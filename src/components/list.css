@@ -1,0 +1,28 @@
+.list-container {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+.list-container li {
+  display: flex;
+  justify-content: space-between;
+  background: #fff;
+  padding: 8px 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  margin-bottom: 8px;
+}
+
+.list-container button {
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 4px 8px;
+  cursor: pointer;
+}
+
+.list-container button:hover {
+  background-color: #b02a37;
+}
